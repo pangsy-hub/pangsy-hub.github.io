@@ -1,1 +1,1 @@
-# pangsy.gitgub.io
+# pangsy.github.io
